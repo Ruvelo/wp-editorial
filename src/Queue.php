@@ -32,7 +32,7 @@ final class Queue
     public static function query(string $view, int $userId, array $filters = []): array
     {
         $query = new WP_Query(self::args($view, $userId, $filters));
-        $posts = array_values(array_filter($query->posts, static fn ($post): bool => $post instanceof WP_Post));
+        $posts = array_values(array_filter($query->posts ?? [], static fn ($post): bool => $post instanceof WP_Post));
 
         return ['posts' => $posts, 'total' => (int) $query->found_posts, 'pages' => (int) $query->max_num_pages];
     }
