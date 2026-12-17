@@ -517,6 +517,9 @@ final class Review
      */
     private static function setIds(int $postId, string $key, array $ids): void
     {
+        if ($postId < 1) {
+            return;
+        }
         delete_post_meta($postId, $key);
         foreach (array_values(array_unique($ids)) as $id) {
             add_post_meta($postId, $key, (int) $id);
