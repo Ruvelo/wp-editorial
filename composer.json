@@ -19,7 +19,7 @@
     "require-dev": {
         "dealerdirect/phpcodesniffer-composer-installer": "^1.0",
         "laravel/pint": "^1.18",
-        "php-stubs/wp-cli-stubs": "^2.11",
+        "php-stubs/wp-cli-stubs": "^3.0",
         "phpstan/phpstan": "^2.1",
         "szepeviktor/phpstan-wordpress": "^2.0",
         "phpunit/phpunit": "^9.6",
