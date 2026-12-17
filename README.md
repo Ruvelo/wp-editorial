@@ -97,7 +97,7 @@ Reviews are on for posts and pages straight away: open a draft and use the **Rev
 
 ## Requirements
 
-- WordPress 7.0 or later (tested up to 7.1)
+- WordPress 7.0 or later (tested up to 7.2)
 - PHP 8.2 or later
 - MySQL or MariaDB, or SQLite through the official integration plugin
 

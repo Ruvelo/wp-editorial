@@ -295,7 +295,7 @@ final class Gate
      */
     public static function onTransition(string $new, string $old, WP_Post $post): void
     {
-        if (! in_array($new, ['publish', 'future'], true) || in_array($old, ['publish', 'future'], true) || ! Settings::enabled($post->post_type) || wp_is_post_revision($post)) {
+        if (! in_array($new, ['publish', 'future'], true) || in_array($old, ['publish', 'future'], true) || ! Settings::enabled($post->post_type) || wp_is_post_revision($post) || $post->ID < 1) {
             return;
         }
         $user = get_current_user_id();

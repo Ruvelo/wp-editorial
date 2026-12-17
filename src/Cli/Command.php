@@ -350,13 +350,9 @@ final class Command
         return $user;
     }
 
-    /**
-     * $this->fail() exits; the stubs don't say so.
-     */
     private function fail(string $message): never
     {
         WP_CLI::error($message);
-        exit(1);
     }
 
     private function done(true|WP_Error $result, int $postId, string $message): void
